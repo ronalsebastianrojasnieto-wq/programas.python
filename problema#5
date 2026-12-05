@@ -1,0 +1,35 @@
+# Ronad Sebastian Rojas Nieto
+# Grupo: 1020
+# Fundamentos de programacion
+
+# Matriz de horas trabajadas durante la semana
+
+recursos = [
+    ["Juan", 8, 8, 8, 8, 8],
+    ["Maria", 9, 9, 9, 9, 9],
+    ["Carlos", 7, 8, 7, 8, 8],
+    ["Laura", 8, 8, 9, 8, 8]
+]
+
+# Funcion para calcular las horas y clasificar la jornada
+def calcular_jornada(recurso):
+    total = sum(recurso[1:6])
+
+    if total > 40:
+        clasificacion = "Sobretiempo"
+    else:
+        clasificacion = "Horario estandar"
+
+    return total, clasificacion
+
+
+# Mostrar los resultados
+print("REPORTE DE HORAS SEMANALES")
+
+for recurso in recursos:
+    total, clasificacion = calcular_jornada(recurso)
+
+    print("Nombre:", recurso[0])
+    print("Total de horas:", total)
+    print("Clasificacion:", clasificacion)
+    
